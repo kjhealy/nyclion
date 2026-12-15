@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nyclion <img src="man/figures/nyclion.png" align="right" width="360" alt="nyclion package hex logo">
+# nyclion <img src="man/figures/nyclion.png" align="right" width="224" alt="nyclion package hex logo">
 
 <!-- badges: start -->
 
